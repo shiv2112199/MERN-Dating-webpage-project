@@ -32,6 +32,7 @@ const Login = () => {
                 })
             } else {
                 console.log(data.message || "Login failed")
+                alert("Invalid user or password")
                 return;
             }
             navigate("/alluser")
